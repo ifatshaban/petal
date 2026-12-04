@@ -22,7 +22,7 @@ window.DEFAULT_GAMES = [
   { name: "Krillion",     url: "https://krillion.io/",                            group: "Other" },
   { name: "Fermi",        url: "https://fermi.gg/",                               group: "Other" },
   { name: "Semantle",     url: "https://semantle.com/",                           group: "Other" },
-  { name: "Middleword",   url: "https://middleword.com/",                         group: "Other" },
+  { name: "Middle Word",  url: "https://middleword.com/",                         group: "Other" },
 ];
 
 window.SUGGESTED_GAMES = [
