@@ -70,3 +70,14 @@ There's no build step. Any static server works:
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
+
+## Checks
+
+Every pull request runs [`tests/checks.js`](tests/checks.js) on GitHub Actions. It checks that the code parses, that every offline file and icon exists and that no game link is duplicated, then runs a quick test in an emulated iPhone.
+To run it yourself:
+
+```sh
+npm install --no-save playwright && npx playwright install chromium
+python3 -m http.server 8765 &
+node tests/checks.js
+```
