@@ -27,7 +27,7 @@ window.DEFAULT_GAMES = [
 
   { name: "Bandle",       url: "https://bandle.app/",                             group: "Music" },
   { name: "שירדל",        url: "https://shirdle.app/",                            group: "Music" },
-  { name: "נחשת'שיר",     url: "https://nacheshtashir.lovable.app/",              group: "Music" },
+  { name: "נחשיר",        url: "https://guesssong.co.il/",                        group: "Music" },
 ];
 
 window.SUGGESTED_GAMES = [
@@ -69,5 +69,5 @@ window.BUILTIN_ICONS = {
   "perceptle.io": "icons/games/perceptle.png",
   "bandle.app": "icons/games/bandle.png",
   "shirdle.app": "icons/games/shirdle.png",
-  "nacheshtashir.lovable.app": "icons/games/nacheshtashir.png",
+  "guesssong.co.il": "icons/games/guesssong.png",
 };
