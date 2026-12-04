@@ -1,5 +1,5 @@
 // Bump this when you change any app file so phones pick up the new version.
-const CACHE = "petal-v10";
+const CACHE = "petal-v11";
 const ICON_CACHE = "petal-icons-v1";
 const ICON_HOSTS = ["www.google.com", "icons.duckduckgo.com"];
 const ASSETS = [
@@ -31,6 +31,10 @@ const ASSETS = [
   "icons/games/fermi.png",
   "icons/games/semantle.png",
   "icons/games/middleword.png",
+  "icons/games/perceptle.png",
+  "icons/games/bandle.png",
+  "icons/games/shirdle.png",
+  "icons/games/nacheshtashir.png",
 ];
 
 self.addEventListener("install", (e) => {

@@ -23,6 +23,11 @@ window.DEFAULT_GAMES = [
   { name: "Fermi",        url: "https://fermi.gg/",                               group: "Other" },
   { name: "Semantle",     url: "https://semantle.com/",                           group: "Other" },
   { name: "Middle Word",  url: "https://middleword.com/",                         group: "Other" },
+  { name: "Perceptle",    url: "https://perceptle.io/",                           group: "Other" },
+
+  { name: "Bandle",       url: "https://bandle.app/",                             group: "Music" },
+  { name: "שירדל",        url: "https://shirdle.app/",                            group: "Music" },
+  { name: "נחשת'שיר",     url: "https://nacheshtashir.lovable.app/",              group: "Music" },
 ];
 
 window.SUGGESTED_GAMES = [
@@ -33,8 +38,7 @@ window.SUGGESTED_GAMES = [
   { name: "Worldle",       url: "https://worldlegame.io/",                         group: "Geography" },
   { name: "Globle",        url: "https://globle-game.com/",                        group: "Geography" },
   { name: "Travle",        url: "https://travle.earth/",                           group: "Geography" },
-  { name: "Framed",        url: "https://framed.wtf/",                             group: "Movies & Music" },
-  { name: "Bandle",        url: "https://bandle.app/",                             group: "Movies & Music" },
+  { name: "Framed",        url: "https://framed.wtf/",                             group: "Movies" },
   { name: "Contexto",      url: "https://contexto.me/",                            group: "Words" },
   { name: "Quordle",       url: "https://www.merriam-webster.com/games/quordle/",  group: "Words" },
   { name: "Waffle",        url: "https://wafflegame.net/daily",                    group: "Words" },
@@ -62,4 +66,8 @@ window.BUILTIN_ICONS = {
   "fermi.gg": "icons/games/fermi.png",
   "semantle.com": "icons/games/semantle.png",
   "middleword.com": "icons/games/middleword.png",
+  "perceptle.io": "icons/games/perceptle.png",
+  "bandle.app": "icons/games/bandle.png",
+  "shirdle.app": "icons/games/shirdle.png",
+  "nacheshtashir.lovable.app": "icons/games/nacheshtashir.png",
 };
