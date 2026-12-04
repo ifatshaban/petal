@@ -1,5 +1,5 @@
 // Bump this when you change any app file so phones pick up the new version.
-const CACHE = "petal-v12";
+const CACHE = "petal-v13";
 const ICON_CACHE = "petal-icons-v1";
 const ICON_HOSTS = ["www.google.com", "icons.duckduckgo.com"];
 const ASSETS = [
@@ -18,6 +18,16 @@ const ASSETS = [
   "fonts/newsreader-latin-opsz-italic.woff2",
   "fonts/ibm-plex-mono-latin-400-normal.woff2",
   "fonts/ibm-plex-mono-latin-500-normal.woff2",
+  "icons/games/wordle.png",
+  "icons/games/connections.png",
+  "icons/games/strands.png",
+  "icons/games/spelling-bee.png",
+  "icons/games/mini.png",
+  "icons/games/pips.png",
+  "icons/games/letter-boxed.png",
+  "icons/games/tiles.png",
+  "icons/games/sudoku.png",
+  "icons/games/crossword.png",
   "icons/games/queens.png",
   "icons/games/tango.png",
   "icons/games/zip.png",

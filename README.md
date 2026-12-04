@@ -33,11 +33,11 @@ To move your list to a new phone, use **Export backup** and then **Import backup
 
 ### About the icons
 
-The LinkedIn games, Krillion, Fermi, Semantle, Middle Word, Perceptle and the Music games use their own icons, which are stored with the app in `icons/games/`.
+The NYT games, the LinkedIn games, Krillion, Fermi, Semantle, Middle Word, Perceptle and the Music games use their own icons, which are stored with the app in `icons/games/`.
 They're matched by link, so they also show up for anyone who already had those games.
 Every other game gets its website's icon from Google's favicon service, with DuckDuckGo's as a backup, so those services see the websites in your list.
 If neither has an icon, the game gets a lettered tile.
-The NYT games still share the NYT "T" because nytimes.com couldn't be reached while building this.
+The NYT icons come from the NYT Games logos on Wikimedia Commons.
 To change any game's icon, enter an emoji or an image link in its **Icon** field.
 
 ## Put it online (free, with GitHub Pages)

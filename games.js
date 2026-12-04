@@ -53,6 +53,17 @@ window.SUGGESTED_GAMES = [
 // its own picture instead of the LinkedIn logo. Games added by hand still fall back to
 // the site's icon.
 window.BUILTIN_ICONS = {
+  "nytimes.com/games/wordle/index.html": "icons/games/wordle.png",
+  "nytimes.com/games/wordle": "icons/games/wordle.png",
+  "nytimes.com/games/connections": "icons/games/connections.png",
+  "nytimes.com/games/strands": "icons/games/strands.png",
+  "nytimes.com/puzzles/spelling-bee": "icons/games/spelling-bee.png",
+  "nytimes.com/crosswords/game/mini": "icons/games/mini.png",
+  "nytimes.com/games/pips": "icons/games/pips.png",
+  "nytimes.com/puzzles/letter-boxed": "icons/games/letter-boxed.png",
+  "nytimes.com/puzzles/tiles": "icons/games/tiles.png",
+  "nytimes.com/puzzles/sudoku": "icons/games/sudoku.png",
+  "nytimes.com/crosswords": "icons/games/crossword.png",
   "linkedin.com/games/queens": "icons/games/queens.png",
   "linkedin.com/games/tango": "icons/games/tango.png",
   "linkedin.com/games/zip": "icons/games/zip.png",
