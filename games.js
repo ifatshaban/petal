@@ -27,6 +27,9 @@ window.DEFAULT_GAMES = [
 
 window.SUGGESTED_GAMES = [
   { name: "NYT Crossword", url: "https://www.nytimes.com/crosswords",              group: "NYT Games" },
+  { name: "Sumbreak",      url: "https://www.linkedin.com/games/sumbreak/",        group: "LinkedIn" },
+  { name: "Wend",          url: "https://www.linkedin.com/games/wend/",            group: "LinkedIn" },
+  { name: "Patches",       url: "https://www.linkedin.com/games/patches/",         group: "LinkedIn" },
   { name: "Worldle",       url: "https://worldlegame.io/",                         group: "Geography" },
   { name: "Globle",        url: "https://globle-game.com/",                        group: "Geography" },
   { name: "Travle",        url: "https://travle.earth/",                           group: "Geography" },
@@ -40,3 +43,23 @@ window.SUGGESTED_GAMES = [
   { name: "Metazooa",      url: "https://metazooa.com/",                           group: "Other" },
   { name: "Guardian Quick Crossword", url: "https://www.theguardian.com/crosswords/series/quick", group: "Crosswords" },
 ];
+
+// Game-specific icons stored with the app, matched by link (without https://, www. or a
+// trailing slash). These win over the website's generic icon, so every LinkedIn game gets
+// its own picture instead of the LinkedIn logo. Games added by hand still fall back to
+// the site's icon.
+window.BUILTIN_ICONS = {
+  "linkedin.com/games/queens": "icons/games/queens.png",
+  "linkedin.com/games/tango": "icons/games/tango.png",
+  "linkedin.com/games/zip": "icons/games/zip.png",
+  "linkedin.com/games/mini-sudoku": "icons/games/mini-sudoku.png",
+  "linkedin.com/games/crossclimb": "icons/games/crossclimb.png",
+  "linkedin.com/games/pinpoint": "icons/games/pinpoint.png",
+  "linkedin.com/games/sumbreak": "icons/games/sumbreak.png",
+  "linkedin.com/games/wend": "icons/games/wend.png",
+  "linkedin.com/games/patches": "icons/games/patches.png",
+  "krillion.io": "icons/games/krillion.png",
+  "fermi.gg": "icons/games/fermi.png",
+  "semantle.com": "icons/games/semantle.png",
+  "middleword.com": "icons/games/middleword.png",
+};

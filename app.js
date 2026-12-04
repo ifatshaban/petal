@@ -208,6 +208,9 @@
       `https://icons.duckduckgo.com/ip3/${encodeURIComponent(host)}.ico`,
     ];
   };
+  const linkKey = (url) => String(url || "").trim().toLowerCase()
+    .replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").replace(/\/+$/, "");
+  const builtinIcon = (url) => (window.BUILTIN_ICONS || {})[linkKey(url)] || null;
   const resolved = new Map(); // key -> working src, or "" for "use letter"
 
   function iconEl(game) {
@@ -219,8 +222,9 @@
     };
     if (custom && !isLink(custom)) { wrap.className = "ico emoji"; wrap.textContent = custom; return wrap; }
 
-    const sources = custom ? [custom] : iconSources(game.url);
-    const key = custom || hostOf(game.url);
+    const builtin = custom ? null : builtinIcon(game.url);
+    const sources = custom ? [custom] : [builtin, ...iconSources(game.url)].filter(Boolean);
+    const key = custom || builtin || hostOf(game.url);
     if (resolved.has(key)) {
       const src = resolved.get(key);
       if (src) wrap.append(h("img", { src, alt: "", referrerpolicy: "no-referrer" })); else letter();

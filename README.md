@@ -33,10 +33,12 @@ To move your list to a new phone, use **Export backup** and then **Import backup
 
 ### About the icons
 
-Icons come from Google's favicon service, with DuckDuckGo's as a backup, so those services see the websites in your list.
+The LinkedIn games, Krillion, Fermi, Semantle and Middle Word use their own icons, which are stored with the app in `icons/games/`.
+They're matched by link, so they also show up for anyone who already had those games.
+Every other game gets its website's icon from Google's favicon service, with DuckDuckGo's as a backup, so those services see the websites in your list.
 If neither has an icon, the game gets a lettered tile.
-A website has one icon, so games from the same site share it: all the NYT games show the NYT "T" and all the LinkedIn games show the LinkedIn logo.
-To tell them apart, give a game its own emoji or image link in its **Icon** field.
+The NYT games still share the NYT "T" because nytimes.com couldn't be reached while building this.
+To change any game's icon, enter an emoji or an image link in its **Icon** field.
 
 ## Put it online (free, with GitHub Pages)
 
