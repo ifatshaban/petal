@@ -1,5 +1,5 @@
 // Bump this when you change any app file so phones pick up the new version.
-const CACHE = "petal-v8";
+const CACHE = "petal-v9";
 const ICON_CACHE = "petal-icons-v1";
 const ICON_HOSTS = ["www.google.com", "icons.duckduckgo.com"];
 const ASSETS = [

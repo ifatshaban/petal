@@ -20,6 +20,9 @@ window.DEFAULT_GAMES = [
   { name: "Pinpoint",     url: "https://www.linkedin.com/games/pinpoint/",        group: "LinkedIn" },
 
   { name: "Krillion",     url: "https://krillion.io/",                            group: "Other" },
+  { name: "Fermi",        url: "https://fermi.gg/",                               group: "Other" },
+  { name: "Semantle",     url: "https://semantle.com/",                           group: "Other" },
+  { name: "Middleword",   url: "https://middleword.com/",                         group: "Other" },
 ];
 
 window.SUGGESTED_GAMES = [
@@ -32,7 +35,6 @@ window.SUGGESTED_GAMES = [
   { name: "Contexto",      url: "https://contexto.me/",                            group: "Words" },
   { name: "Quordle",       url: "https://www.merriam-webster.com/games/quordle/",  group: "Words" },
   { name: "Waffle",        url: "https://wafflegame.net/daily",                    group: "Words" },
-  { name: "Semantle",      url: "https://semantle.com/",                           group: "Words" },
   { name: "Nerdle",        url: "https://nerdlegame.com/",                         group: "Numbers" },
   { name: "Costcodle",     url: "https://costcodle.com/",                          group: "Other" },
   { name: "Metazooa",      url: "https://metazooa.com/",                           group: "Other" },
